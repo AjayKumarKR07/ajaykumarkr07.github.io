@@ -134,7 +134,8 @@ An interactive health assessment application using rule-based intelligence.
 
 **Tech Stack:** React, JavaScript, Rule-Based AI, Chart.js.
 
-🔗 Live Demo: https://fever-scan.netlify.app  
+🔗 Live Demo: https://fever-scan.netlify.app 
+
 📌 Repository: https://github.com/AjayKumarKR07/Fever_Scan
 
 ## 🛠️ Technical Skills
